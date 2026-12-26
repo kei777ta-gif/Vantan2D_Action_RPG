@@ -1,6 +1,10 @@
 using UnityEngine;
 
+<<<<<<< HEAD
 namespace Vantan2D.RPG
+=======
+namespace Vantan2d.ActionRPG
+>>>>>>> feature/enemy
 {
     public class Enemy : MonoBehaviour
     {
@@ -8,6 +12,7 @@ namespace Vantan2D.RPG
 
         public float _power;
 
+<<<<<<< HEAD
         bool _isPaused;
 
         Vector3 _initPosition;
@@ -27,10 +32,17 @@ namespace Vantan2D.RPG
         {
             _initPosition = transform.position;
             _angle = 0f;
+=======
+
+        void Start()
+        {
+
+>>>>>>> feature/enemy
         }
 
         void Update()
         {
+<<<<<<< HEAD
             if (_isPaused)
             {
                 return;
@@ -43,3 +55,9 @@ namespace Vantan2D.RPG
         }
     }
 }
+=======
+
+        }
+    }
+}
+>>>>>>> feature/enemy
